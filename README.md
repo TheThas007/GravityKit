@@ -1,10 +1,16 @@
-# GravityKit
+# GravityKit — AI Coding Agents, Skills & Frontend Design Framework
 
-**A self-contained, drop-in Antigravity AI Software Development Framework** packed with **7 specialized agents**, **24 curated design/animation/audit skills**, and **strict change-control guardrails** (`GEMINI.md` & `AGENTS.md`).
+**GravityKit** is an open-source, drop-in **AI software development framework** for **Antigravity, Gemini, Claude Code, and modern AI coding agents**. It bundles **7 specialized read-only audit & QA subagents**, **24 curated frontend design, GSAP/Three.js animation, and WCAG accessibility skills**, and **strict minimal-change guardrails** (`GEMINI.md` & `AGENTS.md`) to stop AI slop and prevent uncontrolled code edits.
 
 [![Agents](https://img.shields.io/badge/AGENTS-7%20SPECIALIZED-18181B?style=for-the-badge&logo=github&logoColor=white)](#-specialized-agent-roster)
 [![Skills](https://img.shields.io/badge/SKILLS-24%20CURATED-3178C6?style=for-the-badge&logo=sparkles&logoColor=white)](#-included-skills-24)
 [![Policy](https://img.shields.io/badge/POLICY-MINIMAL%20CHANGE-22C55E?style=for-the-badge&logo=shield&logoColor=white)](#-governance--safety-rules)
+[![License: MIT](https://img.shields.io/badge/LICENSE-MIT-F59E0B?style=for-the-badge)](./LICENSE)
+
+> **If GravityKit helps your AI coding workflow, give it a ⭐ Star on GitHub so more developers can discover it!**
+
+### Quick Navigation
+[Why GravityKit?](#what-is-gravitykit-used-for) · [Directory Structure](#directory-structure) · [7 Specialized Agents](#specialized-agent-roster) · [24 Curated Skills](#included-skills-24) · [Safety Rules](#governance--safety-rules) · [Quick Start](#quick-start) · [FAQ](#frequently-asked-questions)
 
 ---
 
@@ -119,6 +125,23 @@ Copy the following into your project root:
 Antigravity automatically discovers `.agents/`, `GEMINI.md`, and `AGENTS.md` when opened in your workspace, and project-local rules take priority over global defaults.
 
 ---
+
+## Frequently Asked Questions
+
+### How does GravityKit stop AI coding agents from breaking unrelated files?
+`GEMINI.md` enforces a **Strict Minimal Change Policy**, file protection checks, and mandatory pre/post `git diff` verification. Combined with the read-only `code-change-guardian` subagent, unauthorized refactoring and scope creep are blocked automatically.
+
+### Can I use GravityKit skills for frontend design, GSAP, and Three.js animations?
+Yes. GravityKit includes 24 production-grade skills covering anti-slop UI design (`taste-skill`, `impeccable`, `soft-skill`, `minimalist-skill`, `brutalist-skill`), GSAP ScrollTrigger & Lenis smooth scroll (`premium-web-animations`, `ultimate-animation-skill-pack`), Apple-style scroll video websites (`apple-scroll-video-website`), WCAG 2.2 accessibility (`antigravity-wcag-audit-patterns`), and API authentication patterns (`api-auth-patterns`).
+
+### How do I install GravityKit in an existing repository?
+Copy `.agents/`, `AGENTS.md`, and `GEMINI.md` into the root of your repository. Antigravity automatically discovers and applies them with project-local priority.
+
+---
+
+## License
+
+Licensed under the [MIT License](./LICENSE). Free to use, fork, and customize for personal and commercial projects.
 
 ## Author
 
