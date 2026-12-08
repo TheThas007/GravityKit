@@ -145,4 +145,4 @@ Licensed under the [MIT License](./LICENSE). Free to use, fork, and customize fo
 
 ## Author
 
-**Selvanantham Thasmilan** — [GitHub](https://github.com/TheThas007) · [Portfolio](https://thasz.netlify.app/)
+**Selvanantham Thasmilan** — [GitHub](https://github.com/TheThas007) · [Portfolio](https://www.thasz.dev/)
